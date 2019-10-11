@@ -2,5 +2,5 @@
 
 ## Summary
 
-1. Naming conventions and documentation
+1. [Coding conventions and documentation](https://github.com/CLacaile/RouleMaPouleSansNidDePoule/wiki/Coding-conventions-and-documentation)
 
