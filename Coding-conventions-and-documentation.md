@@ -47,7 +47,7 @@ digest.py:54:80: E501 line too long (83 > 79 characters)
 
 # Documentation
 
-The docstring used is Google Docstring type and the documentation will be generated using Sphinx. The functions should be as follows: 
+The docstring used is Google Docstring type and the documentation will be generated using Sphinx. For exampe, functions should be described as follows: 
 ```python
 def func(arg1, arg2):
     """Summary line.
