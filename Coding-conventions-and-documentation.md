@@ -81,3 +81,5 @@ def func(arg1, arg2):
 
     return True
 ```
+
+For a full description, see [this link.](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html#example-google)
