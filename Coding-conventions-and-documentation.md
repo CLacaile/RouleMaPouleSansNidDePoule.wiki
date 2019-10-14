@@ -34,10 +34,10 @@ my_var3 = my_var1 + my_var2
 # do:
 my_var3 = my_var1.join(my_var2)
 ```
-It is highly recommended to use the pep8 python plugin: 
+It is highly recommended to use the pycodestyle (former pep8) python plugin: 
 ```bash
-$ pip install pep8
-$ pep8 digest.py 
+$ pip install -U pycodestyle 
+$ pycodestyle digest.py 
 digest.py:24:3: E111 indentation is not a multiple of four
 digest.py:25:3: E111 indentation is not a multiple of four
 digest.py:26:3: E111 indentation is not a multiple of four
