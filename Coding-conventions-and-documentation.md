@@ -1,6 +1,6 @@
 # Coding conventions and documentation
 
-# Coding conventions
+## Coding conventions
 
 The whole project will be developed using Python 3. Therefore, it has been decided to use PEP8 convention. The full documentation can be found on the official website www.pep8.org but here is a short cheat sheet:
 
@@ -45,7 +45,7 @@ digest.py:50:18: E225 missing whitespace around operator
 digest.py:54:80: E501 line too long (83 > 79 characters)
 ```
 
-# Documentation
+## Documentation
 
 The docstring used is Google Docstring type and the documentation will be generated using Sphinx. For exampe, functions should be described as follows: 
 ```python
